@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARSHIA AI — دستیار هوشمند</title>
+<style>
+:root{--bg:#070b09;--panel:#101713;--line:#1d6b46;--green:#00e78a;--gold:#e8c35a;--text:#eaf5ee;--muted:#9bb0a4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#123323 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+header{padding:22px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #163b29}
+.logo{font-size:25px;font-weight:900;color:var(--gold);letter-spacing:1px}.logo small{display:block;color:var(--muted);font-size:12px;letter-spacing:0;margin-top:5px}
+main{max-width:1100px;margin:auto;padding:28px 18px}.hero{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+h1{font-size:clamp(28px,5vw,46px);margin:8px 0;color:#fff}h1 span{color:var(--gold)}.sub{color:var(--muted);line-height:1.9}
+.pill{border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--green)}
+.grid{display:grid;grid-template-columns:1.4fr .8fr;gap:18px;margin-top:24px}.card{background:linear-gradient(145deg,#111a14,#080d0a);border:1px solid #1d5136;border-radius:18px;padding:20px;box-shadow:0 0 25px #00a45b0b}
+.card h2{font-size:18px;margin:0 0 16px}.chat{min-height:220px;max-height:350px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.msg{padding:13px 15px;border-radius:14px;line-height:1.8;max-width:95%;white-space:pre-wrap}.bot{background:#14271c;border:1px solid #20573a;align-self:flex-start}.user{background:#163b2a;border:1px solid #00a56a;align-self:flex-end}
+form{display:flex;gap:8px;margin-top:15px}input,textarea,select{background:#080e0a;color:var(--text);border:1px solid #28543a;border-radius:12px;padding:13px;font:inherit;min-width:0}input{flex:1}button{background:linear-gradient(120deg,#00a96b,#00e78a);border:0;color:#03140b;font-weight:bold;padding:12px 18px;border-radius:12px;cursor:pointer;font:inherit}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.quick button{background:#17251b;color:#d9f4e3;border:1px solid #275c3c;font-size:13px}
+.stat{font-size:25px;color:var(--gold);font-weight:bold}.muted{color:var(--muted);font-size:13px;line-height:1.8}.stack{display:grid;gap:14px}.task{display:flex;gap:10px;align-items:center;margin:10px 0}.task input{flex:0;width:auto;accent-color:var(--green)}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.tool{padding:16px;border:1px solid #24563a;border-radius:14px;background:#0d1510;cursor:pointer}.tool strong{display:block;color:var(--gold);margin-bottom:8px}.tool:hover{border-color:var(--green)}
+footer{text-align:center;color:#71877a;padding:25px;font-size:12px}
+@media(max-width:750px){.grid{grid-template-columns:1fr}.tools{grid-template-columns:1fr 1fr}.hero{align-items:flex-start}}
+</style></head>
+<body>
+<header><div class="logo">ARSHIA AI <small>Think · Analyze · Grow</small></div><div class="pill">● دستیار شخصی</div></header>
+<main>
+<section class="hero"><div><div class="pill">Business Intelligence · Personal AI</div><h1>هوشمندتر فکر کن،<br><span>هدفمندتر رشد کن.</span></h1><p class="sub">داشبورد شخصی برای تحلیل، یادگیری، برنامه‌ریزی و توسعه ایده‌های کسب‌وکار.</p></div><div class="card"><div class="muted">تمرکز امروز</div><div class="stat">یادگیری + اقدام</div><div class="muted">هر قدم کوچک، پیشرفت واقعی است.</div></div></section>
+<div class="grid">
+<section class="card"><h2>✦ گفت‌وگو با ARSHIA AI</h2><div id="chat" class="chat"><div class="msg bot">سلام! من دستیار تحلیلی تو هستم. موضوع، ایده یا مسئله‌ات رو بنویس تا با هم بررسی کنیم. (این نسخه نمایشی پاسخ‌ها را در مرورگر تولید می‌کند و به مدل آنلاین متصل نیست.)</div></div>
+<div class="quick"><button type="button" data-p="یک ایده کسب‌وکار کم‌هزینه پیشنهاد بده و ریسک‌هایش را تحلیل کن.">ایده کسب‌وکار</button><button type="button" data-p="برای یادگیری طلافروشی یک برنامه ۳۰ دقیقه‌ای بده.">یادگیری طلافروشی</button><button type="button" data-p="این ایده را با نقاط قوت، ضعف، فرصت و تهدید تحلیل کن:">تحلیل SWOT</button></div>
+<form id="send"><input id="prompt" placeholder="پیامت رو بنویس..." autocomplete="off"><button>ارسال</button></form></section>
+<aside class="stack"><section class="card"><h2>📊 پنل تمرکز</h2><div class="muted">پروژه‌های در حال پیگیری</div><p><span class="stat">۳</span> <span class="muted">هدف نمونه</span></p><div class="muted">این اعداد نمایشی‌اند و به حساب یا داده واقعی متصل نیستند.</div></section>
+<section class="card"><h2>✓ چک‌لیست امروز</h2><label class="task"><input type="checkbox"> ۲۰ دقیقه یادگیری</label><label class="task"><input type="checkbox"> بررسی یک ایده</label><label class="task"><input type="checkbox"> ثبت قدم بعدی</label><p class="muted">تیک‌ها تا وقتی صفحه باز است حفظ می‌شوند.</p></section></aside>
+</div>
+<section class="tools"><div class="tool" data-p="یک فرصت کسب‌وکار را از نظر مشتری، هزینه، درآمد و ریسک تحلیل کن."><strong>◈ تحلیل کسب‌وکار</strong><span class="muted">بازار، ریسک، مدل درآمد</span></div><div class="tool" data-p="برای هدفی که می‌گویم برنامه اجرایی مرحله‌ای و واقع‌بینانه بساز."><strong>⌁ برنامه‌ریز</strong><span class="muted">تبدیل هدف به اقدام</span></div><div class="tool" data-p="یک درس کوتاه و کاربردی درباره استفاده حرفه‌ای از هوش مصنوعی آموزش بده."><strong>⌘ آموزش AI</strong><span class="muted">مهارت‌های کاربردی</span></div></section>
+</main><footer>ARSHIA AI · Prototype v1 · داده‌ها محلی و نمونه هستند</footer>
+<script>
+const chat=document.querySelector('#chat'),form=document.querySelector('#send'),input=document.querySelector('#prompt');
+function add(text,cls){let d=document.createElement('div');d.className='msg '+cls;d.textContent=text;chat.appendChild(d);chat.scrollTop=chat.scrollHeight}
+function respond(q){let s=q.toLowerCase();if(s.includes('طلافروشی')||s.includes('طلا'))return 'برای شروع امن و اصولی:\\n۱) مفاهیم عیار، وزن و اجرت را یاد بگیر.\\n۲) قیمت‌ها را فقط از منابع معتبر و به‌روز بررسی کن.\\n۳) فعلاً تمرین و مشاهده انجام بده؛ معامله یا سرمایه‌گذاری واقعی بدون آموزش و نظارت مناسب نکن.\\n\\nقدم بعدی: یک دفتر ثبت اصطلاحات بساز.';
+if(s.includes('swot')||s.includes('تحلیل'))return 'تحلیل اولیه:\\n• قوت: چه مزیت یا مهارتی داری؟\\n• ضعف: چه منابع یا تجربه‌ای کم است؟\\n• فرصت: کدام نیاز مشتری هنوز پاسخ نگرفته؟\\n• تهدید: رقبا، هزینه‌ها و قوانین چه اثری دارند؟\\n\\nبرای تحلیل دقیق، شرح ایده و مشتری هدف را اضافه کن.';
+if(s.includes('ایده')||s.includes('کسب‌وکار'))return 'ایده کم‌هزینه برای بررسی: ارائه خدمات محتوایی ساده به کسب‌وکارهای محلی با کمک ابزارهای AI.\\nاعتبارسنجی: با چند صاحب کسب‌وکار درباره نیاز واقعی صحبت کن، نمونه بساز و قبل از هزینه‌کردن بازخورد بگیر. درآمد تضمینی نیست.';
+if(s.includes('برنامه'))return 'برنامه اجرایی: ۱) هدف قابل‌اندازه‌گیری ۲) سه اقدام کوچک ۳) زمان‌بندی ۴) معیار نتیجه ۵) مرور و اصلاح.\\nهدف دقیق را بفرست تا برنامه اختصاصی‌تر بسازم.';
+return 'برای بررسی حرفه‌ای‌تر، مسئله را این‌طور مشخص کن: هدف چیست؟ چه محدودیت‌هایی داری؟ چه اطلاعاتی در دست است؟ چه نتیجه‌ای می‌خواهی؟\\n\\nمی‌توانم ساختار تحلیل، گزینه‌ها، ریسک‌ها و قدم بعدی را پیشنهاد بدهم؛ این نسخه هنوز به مدل هوش مصنوعی آنلاین متصل نیست.'}
+function send(q){q=q.trim();if(!q)return;add(q,'user');input.value='';setTimeout(()=>add(respond(q),'bot'),250)}
+form.addEventListener('submit',e=>{e.preventDefault();send(input.value)});document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>send(b.dataset.p)));
+</script></body></html>
